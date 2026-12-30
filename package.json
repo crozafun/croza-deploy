@@ -1,0 +1,22 @@
+{
+  "name": "croza-deploy-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node api/server.js",
+    "compile": "node compile.cjs",
+    "test": "node test/fee-math.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "solc": "^0.8.26",
+    "viem": "^2.58.16"
+  },
+  "type": "module"
+}
